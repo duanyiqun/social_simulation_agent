@@ -1,0 +1,228 @@
+{"tick": 0, "agent_id": "media1", "event": "broadcast_response", "data": {"message": "Policy P1 introduced: Carbon tax with subsidies for green tech.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.2}, "rad_index": 0.2}}
+{"tick": 0, "agent_id": "policy1", "event": "broadcast_response", "data": {"message": "Policy P1 introduced: Carbon tax with subsidies for green tech.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.4}, "rad_index": 0.4}}
+{"tick": 0, "agent_id": "citizens1", "event": "broadcast_response", "data": {"message": "Media digest at tick 0: continuing coverage of environmental policy.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.0}, "rad_index": 0.0}}
+{"tick": 0, "agent_id": "media1", "event": "influence_update", "data": {"before": {"env_policy": 0.2}, "after": {"env_policy": 0.2}}}
+{"tick": 0, "agent_id": "policy1", "event": "influence_update", "data": {"before": {"env_policy": 0.4}, "after": {"env_policy": 0.3392}}}
+{"tick": 0, "agent_id": "activist1", "event": "influence_update", "data": {"before": {"env_policy": 0.7}, "after": {"env_policy": 0.6072}}}
+{"tick": 0, "agent_id": "conserv1", "event": "influence_update", "data": {"before": {"env_policy": -0.3}, "after": {"env_policy": -0.20089024}}}
+{"tick": 0, "agent_id": "citizens1", "event": "influence_update", "data": {"before": {"env_policy": 0.0}, "after": {"env_policy": 0.10832639999999999}}}
+{"tick": 0, "agent_id": "business1", "event": "influence_update", "data": {"before": {"env_policy": -0.1}, "after": {"env_policy": -0.03559359999999999}}}
+{"tick": 0, "agent_id": "world", "event": "metrics", "data": {"polarization": 0.06738398277654756, "adoption_rate": 0.6666666666666666, "degree_centrality": 0.7999999999999999, "radicalization": 0.24853503999999996}}
+{"tick": 1, "agent_id": "media1", "event": "broadcast_response", "data": {"message": "Media framing: Emphasize economic transition benefits and job creation.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.2}, "rad_index": 0.2}}
+{"tick": 1, "agent_id": "citizens1", "event": "broadcast_response", "data": {"message": "Media digest at tick 1: continuing coverage of environmental policy.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.10832639999999999}, "rad_index": 0.10832639999999999}}
+{"tick": 1, "agent_id": "media1", "event": "influence_update", "data": {"before": {"env_policy": 0.2}, "after": {"env_policy": 0.2}}}
+{"tick": 1, "agent_id": "policy1", "event": "influence_update", "data": {"before": {"env_policy": 0.3392}, "after": {"env_policy": 0.29420384000000005}}}
+{"tick": 1, "agent_id": "activist1", "event": "influence_update", "data": {"before": {"env_policy": 0.6072}, "after": {"env_policy": 0.5373201919999999}}}
+{"tick": 1, "agent_id": "conserv1", "event": "influence_update", "data": {"before": {"env_policy": -0.20089024}, "after": {"env_policy": -0.1217520351232}}}
+{"tick": 1, "agent_id": "citizens1", "event": "influence_update", "data": {"before": {"env_policy": 0.10832639999999999}, "after": {"env_policy": 0.175235758592}}}
+{"tick": 1, "agent_id": "business1", "event": "influence_update", "data": {"before": {"env_policy": -0.03559359999999999}, "after": {"env_policy": 0.013595252480000018}}}
+{"tick": 1, "agent_id": "world", "event": "metrics", "data": {"polarization": 0.043305014454208916, "adoption_rate": 0.8333333333333334, "degree_centrality": 0.7999999999999999, "radicalization": 0.22368451303253334}}
+{"tick": 2, "agent_id": "activist1", "event": "broadcast_response", "data": {"message": "Public discourse: Debates on fairness and rural impacts.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.5373201919999999}, "rad_index": 0.5373201919999999}}
+{"tick": 2, "agent_id": "conserv1", "event": "broadcast_response", "data": {"message": "Public discourse: Debates on fairness and rural impacts.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": -0.1217520351232}, "rad_index": 0.1217520351232}}
+{"tick": 2, "agent_id": "citizens1", "event": "broadcast_response", "data": {"message": "Public discourse: Debates on fairness and rural impacts.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.175235758592}, "rad_index": 0.175235758592}}
+{"tick": 2, "agent_id": "citizens1", "event": "broadcast_response", "data": {"message": "Media digest at tick 2: continuing coverage of environmental policy.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.175235758592}, "rad_index": 0.175235758592}}
+{"tick": 2, "agent_id": "media1", "event": "influence_update", "data": {"before": {"env_policy": 0.2}, "after": {"env_policy": 0.2}}}
+{"tick": 2, "agent_id": "policy1", "event": "influence_update", "data": {"before": {"env_policy": 0.29420384000000005}, "after": {"env_policy": 0.26105597388800006}}}
+{"tick": 2, "agent_id": "activist1", "event": "influence_update", "data": {"before": {"env_policy": 0.5373201919999999}, "after": {"env_policy": 0.48352667119615994}}}
+{"tick": 2, "agent_id": "conserv1", "event": "influence_update", "data": {"before": {"env_policy": -0.1217520351232}, "after": {"env_policy": -0.058682769389633536}}}
+{"tick": 2, "agent_id": "citizens1", "event": "influence_update", "data": {"before": {"env_policy": 0.175235758592}, "after": {"env_policy": 0.21511457621774335}}}
+{"tick": 2, "agent_id": "business1", "event": "influence_update", "data": {"before": {"env_policy": 0.013595252480000018}, "after": {"env_policy": 0.05127401865113602}}}
+{"tick": 2, "agent_id": "world", "event": "metrics", "data": {"polarization": 0.02883340833471766, "adoption_rate": 0.8333333333333334, "degree_centrality": 0.7999999999999999, "radicalization": 0.21160900155711215}}
+{"tick": 3, "agent_id": "activist1", "event": "broadcast_response", "data": {"message": "Secondary effects: Industry lobby raises concerns; activists launch campaign.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.48352667119615994}, "rad_index": 0.48352667119615994}}
+{"tick": 3, "agent_id": "business1", "event": "broadcast_response", "data": {"message": "Secondary effects: Industry lobby raises concerns; activists launch campaign.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.05127401865113602}, "rad_index": 0.05127401865113602}}
+{"tick": 3, "agent_id": "citizens1", "event": "broadcast_response", "data": {"message": "Media digest at tick 3: continuing coverage of environmental policy.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.21511457621774335}, "rad_index": 0.21511457621774335}}
+{"tick": 3, "agent_id": "media1", "event": "influence_update", "data": {"before": {"env_policy": 0.2}, "after": {"env_policy": 0.2}}}
+{"tick": 3, "agent_id": "policy1", "event": "influence_update", "data": {"before": {"env_policy": 0.26105597388800006}, "after": {"env_policy": 0.23678075577436164}}}
+{"tick": 3, "agent_id": "activist1", "event": "influence_update", "data": {"before": {"env_policy": 0.48352667119615994}, "after": {"env_policy": 0.4411861405978493}}}
+{"tick": 3, "agent_id": "conserv1", "event": "influence_update", "data": {"before": {"env_policy": -0.058682769389633536}, "after": {"env_policy": -0.00848924201217176}}}
+{"tick": 3, "agent_id": "citizens1", "event": "influence_update", "data": {"before": {"env_policy": 0.21511457621774335}, "after": {"env_policy": 0.23752961590866967}}}
+{"tick": 3, "agent_id": "business1", "event": "influence_update", "data": {"before": {"env_policy": 0.05127401865113602}, "after": {"env_policy": 0.0802387169743819}}}
+{"tick": 3, "agent_id": "world", "event": "metrics", "data": {"polarization": 0.0197859114369871, "adoption_rate": 0.8333333333333334, "degree_centrality": 0.7999999999999999, "radicalization": 0.20070407854457237}}
+{"tick": 4, "agent_id": "citizens1", "event": "broadcast_response", "data": {"message": "Media digest at tick 4: continuing coverage of environmental policy.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.23752961590866967}, "rad_index": 0.23752961590866967}}
+{"tick": 4, "agent_id": "media1", "event": "influence_update", "data": {"before": {"env_policy": 0.2}, "after": {"env_policy": 0.2}}}
+{"tick": 4, "agent_id": "policy1", "event": "influence_update", "data": {"before": {"env_policy": 0.23678075577436164}, "after": {"env_policy": 0.21914039108254812}}}
+{"tick": 4, "agent_id": "activist1", "event": "influence_update", "data": {"before": {"env_policy": 0.4411861405978493}, "after": {"env_policy": 0.4071423186747132}}}
+{"tick": 4, "agent_id": "conserv1", "event": "influence_update", "data": {"before": {"env_policy": -0.00848924201217176}, "after": {"env_policy": 0.03142318779286274}}}
+{"tick": 4, "agent_id": "citizens1", "event": "influence_update", "data": {"before": {"env_policy": 0.23752961590866967}, "after": {"env_policy": 0.24881642892166028}}}
+{"tick": 4, "agent_id": "business1", "event": "influence_update", "data": {"before": {"env_policy": 0.0802387169743819}, "after": {"env_policy": 0.10259857363438264}}}
+{"tick": 4, "agent_id": "world", "event": "metrics", "data": {"polarization": 0.013924775470818709, "adoption_rate": 1.0, "degree_centrality": 0.7999999999999999, "radicalization": 0.20152015001769452}}
+{"tick": 5, "agent_id": "citizens1", "event": "broadcast_response", "data": {"message": "Media digest at tick 5: continuing coverage of environmental policy.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.24881642892166028}, "rad_index": 0.24881642892166028}}
+{"tick": 5, "agent_id": "media1", "event": "influence_update", "data": {"before": {"env_policy": 0.2}, "after": {"env_policy": 0.2}}}
+{"tick": 5, "agent_id": "policy1", "event": "influence_update", "data": {"before": {"env_policy": 0.21914039108254812}, "after": {"env_policy": 0.20645262821927396}}}
+{"tick": 5, "agent_id": "activist1", "event": "influence_update", "data": {"before": {"env_policy": 0.4071423186747132}, "after": {"env_policy": 0.37923057284001005}}}
+{"tick": 5, "agent_id": "conserv1", "event": "influence_update", "data": {"before": {"env_policy": 0.03142318779286274}, "after": {"env_policy": 0.06315046245413403}}}
+{"tick": 5, "agent_id": "citizens1", "event": "influence_update", "data": {"before": {"env_policy": 0.24881642892166028}, "after": {"env_policy": 0.2531488492223246}}}
+{"tick": 5, "agent_id": "business1", "event": "influence_update", "data": {"before": {"env_policy": 0.10259857363438264}, "after": {"env_policy": 0.11994526076544204}}}
+{"tick": 5, "agent_id": "world", "event": "metrics", "data": {"polarization": 0.010007742358410383, "adoption_rate": 1.0, "degree_centrality": 0.7999999999999999, "radicalization": 0.20365462891686414}}
+{"tick": 0, "agent_id": "media1", "event": "broadcast_response", "data": {"message": "Policy P1 introduced: Carbon tax with subsidies for green tech.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.2}, "rad_index": 0.2}}
+{"tick": 0, "agent_id": "policy1", "event": "broadcast_response", "data": {"message": "Policy P1 introduced: Carbon tax with subsidies for green tech.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.4}, "rad_index": 0.4}}
+{"tick": 0, "agent_id": "citizens1", "event": "broadcast_response", "data": {"message": "Media digest at tick 0: continuing coverage of environmental policy.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.0}, "rad_index": 0.0}}
+{"tick": 0, "agent_id": "media1", "event": "influence_update", "data": {"before": {"env_policy": 0.2}, "after": {"env_policy": 0.18704}}}
+{"tick": 0, "agent_id": "policy1", "event": "influence_update", "data": {"before": {"env_policy": 0.4}, "after": {"env_policy": 0.33850016}}}
+{"tick": 0, "agent_id": "activist1", "event": "influence_update", "data": {"before": {"env_policy": 0.7}, "after": {"env_policy": 0.606246144}}}
+{"tick": 0, "agent_id": "conserv1", "event": "influence_update", "data": {"before": {"env_policy": -0.3}, "after": {"env_policy": -0.20199924275199996}}}
+{"tick": 0, "agent_id": "citizens1", "event": "influence_update", "data": {"before": {"env_policy": 0.0}, "after": {"env_policy": 0.10667830272}}}
+{"tick": 0, "agent_id": "business1", "event": "influence_update", "data": {"before": {"env_policy": -0.1}, "after": {"env_policy": -0.03669478527999999}}}
+{"tick": 0, "agent_id": "world", "event": "metrics", "data": {"polarization": 0.0673401611628141, "adoption_rate": 0.6666666666666666, "degree_centrality": 0.9333333333333335, "radicalization": 0.24619310579199996}}
+{"tick": 1, "agent_id": "media1", "event": "broadcast_response", "data": {"message": "Media framing: Emphasize economic transition benefits and job creation.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.18704}, "rad_index": 0.18704}}
+{"tick": 1, "agent_id": "citizens1", "event": "broadcast_response", "data": {"message": "Media digest at tick 1: continuing coverage of environmental policy.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.10667830272}, "rad_index": 0.10667830272}}
+{"tick": 1, "agent_id": "media1", "event": "influence_update", "data": {"before": {"env_policy": 0.18704}, "after": {"env_policy": 0.1775018180096}}}
+{"tick": 1, "agent_id": "policy1", "event": "influence_update", "data": {"before": {"env_policy": 0.33850016}, "after": {"env_policy": 0.2922867550045184}}}
+{"tick": 1, "agent_id": "activist1", "event": "influence_update", "data": {"before": {"env_policy": 0.606246144}, "after": {"env_policy": 0.5347251343047065}}}
+{"tick": 1, "agent_id": "conserv1", "event": "influence_update", "data": {"before": {"env_policy": -0.20199924275199996}, "after": {"env_policy": -0.12467207942761623}}}
+{"tick": 1, "agent_id": "citizens1", "event": "influence_update", "data": {"before": {"env_policy": 0.10667830272}, "after": {"env_policy": 0.1710566563353264}}}
+{"tick": 1, "agent_id": "business1", "event": "influence_update", "data": {"before": {"env_policy": -0.03669478527999999}, "after": {"env_policy": 0.010707244689343701}}}
+{"tick": 1, "agent_id": "world", "event": "metrics", "data": {"polarization": 0.043325530131407074, "adoption_rate": 0.8333333333333334, "degree_centrality": 0.9333333333333335, "radicalization": 0.21849161462851852}}
+{"tick": 2, "agent_id": "activist1", "event": "broadcast_response", "data": {"message": "Public discourse: Debates on fairness and rural impacts.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.5347251343047065}, "rad_index": 0.5347251343047065}}
+{"tick": 2, "agent_id": "conserv1", "event": "broadcast_response", "data": {"message": "Public discourse: Debates on fairness and rural impacts.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": -0.12467207942761623}, "rad_index": 0.12467207942761623}}
+{"tick": 2, "agent_id": "citizens1", "event": "broadcast_response", "data": {"message": "Public discourse: Debates on fairness and rural impacts.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.1710566563353264}, "rad_index": 0.1710566563353264}}
+{"tick": 2, "agent_id": "citizens1", "event": "broadcast_response", "data": {"message": "Media digest at tick 2: continuing coverage of environmental policy.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.1710566563353264}, "rad_index": 0.1710566563353264}}
+{"tick": 2, "agent_id": "media1", "event": "influence_update", "data": {"before": {"env_policy": 0.1775018180096}, "after": {"env_policy": 0.17049438066609898}}}
+{"tick": 2, "agent_id": "policy1", "event": "influence_update", "data": {"before": {"env_policy": 0.2922867550045184}, "after": {"env_policy": 0.25755201575872627}}}
+{"tick": 2, "agent_id": "activist1", "event": "influence_update", "data": {"before": {"env_policy": 0.5347251343047065}, "after": {"env_policy": 0.47882427259935456}}}
+{"tick": 2, "agent_id": "conserv1", "event": "influence_update", "data": {"before": {"env_policy": -0.12467207942761623}, "after": {"env_policy": -0.06382895872879003}}}
+{"tick": 2, "agent_id": "citizens1", "event": "influence_update", "data": {"before": {"env_policy": 0.1710566563353264}, "after": {"env_policy": 0.20799590484463717}}}
+{"tick": 2, "agent_id": "business1", "event": "influence_update", "data": {"before": {"env_policy": 0.010707244689343701}, "after": {"env_policy": 0.046199934505867325}}}
+{"tick": 2, "agent_id": "world", "event": "metrics", "data": {"polarization": 0.028914980830744525, "adoption_rate": 0.8333333333333334, "degree_centrality": 0.9333333333333335, "radicalization": 0.2041492445172457}}
+{"tick": 3, "agent_id": "activist1", "event": "broadcast_response", "data": {"message": "Secondary effects: Industry lobby raises concerns; activists launch campaign.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.47882427259935456}, "rad_index": 0.47882427259935456}}
+{"tick": 3, "agent_id": "business1", "event": "broadcast_response", "data": {"message": "Secondary effects: Industry lobby raises concerns; activists launch campaign.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.046199934505867325}, "rad_index": 0.046199934505867325}}
+{"tick": 3, "agent_id": "citizens1", "event": "broadcast_response", "data": {"message": "Media digest at tick 3: continuing coverage of environmental policy.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.20799590484463717}, "rad_index": 0.20799590484463717}}
+{"tick": 3, "agent_id": "media1", "event": "influence_update", "data": {"before": {"env_policy": 0.17049438066609898}, "after": {"env_policy": 0.16535640643039345}}}
+{"tick": 3, "agent_id": "policy1", "event": "influence_update", "data": {"before": {"env_policy": 0.25755201575872627}, "after": {"env_policy": 0.23143824472971042}}}
+{"tick": 3, "agent_id": "activist1", "event": "influence_update", "data": {"before": {"env_policy": 0.47882427259935456}, "after": {"env_policy": 0.4340867682289416}}}
+{"tick": 3, "agent_id": "conserv1", "event": "influence_update", "data": {"before": {"env_policy": -0.06382895872879003}, "after": {"env_policy": -0.016077169792054667}}}
+{"tick": 3, "agent_id": "citizens1", "event": "influence_update", "data": {"before": {"env_policy": 0.20799590484463717}, "after": {"env_policy": 0.22735006899861376}}}
+{"tick": 3, "agent_id": "business1", "event": "influence_update", "data": {"before": {"env_policy": 0.046199934505867325}, "after": {"env_policy": 0.07277437680042298}}}
+{"tick": 3, "agent_id": "world", "event": "metrics", "data": {"polarization": 0.019900449638982545, "adoption_rate": 0.8333333333333334, "degree_centrality": 0.9333333333333335, "radicalization": 0.1911805058300228}}
+{"tick": 4, "agent_id": "citizens1", "event": "broadcast_response", "data": {"message": "Media digest at tick 4: continuing coverage of environmental policy.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.22735006899861376}, "rad_index": 0.22735006899861376}}
+{"tick": 4, "agent_id": "media1", "event": "influence_update", "data": {"before": {"env_policy": 0.16535640643039345}, "after": {"env_policy": 0.1615975615341181}}}
+{"tick": 4, "agent_id": "policy1", "event": "influence_update", "data": {"before": {"env_policy": 0.23143824472971042}, "after": {"env_policy": 0.21180046104421968}}}
+{"tick": 4, "agent_id": "activist1", "event": "influence_update", "data": {"before": {"env_policy": 0.4340867682289416}, "after": {"env_policy": 0.39749262667777635}}}
+{"tick": 4, "agent_id": "conserv1", "event": "influence_update", "data": {"before": {"env_policy": -0.016077169792054667}, "after": {"env_policy": 0.02131420848249895}}}
+{"tick": 4, "agent_id": "citizens1", "event": "influence_update", "data": {"before": {"env_policy": 0.22735006899861376}, "after": {"env_policy": 0.2356227223285293}}}
+{"tick": 4, "agent_id": "business1", "event": "influence_update", "data": {"before": {"env_policy": 0.07277437680042298}, "after": {"env_policy": 0.09267063132954789}}}
+{"tick": 4, "agent_id": "world", "event": "metrics", "data": {"polarization": 0.014046849528346303, "adoption_rate": 1.0, "degree_centrality": 0.9333333333333335, "radicalization": 0.1867497018994484}}
+{"tick": 5, "agent_id": "citizens1", "event": "broadcast_response", "data": {"message": "Media digest at tick 5: continuing coverage of environmental policy.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.2356227223285293}, "rad_index": 0.2356227223285293}}
+{"tick": 5, "agent_id": "media1", "event": "influence_update", "data": {"before": {"env_policy": 0.1615975615341181}, "after": {"env_policy": 0.1588546071707101}}}
+{"tick": 5, "agent_id": "policy1", "event": "influence_update", "data": {"before": {"env_policy": 0.21180046104421968}, "after": {"env_policy": 0.19702840196358298}}}
+{"tick": 5, "agent_id": "activist1", "event": "influence_update", "data": {"before": {"env_policy": 0.39749262667777635}, "after": {"env_policy": 0.3669792760941165}}}
+{"tick": 5, "agent_id": "conserv1", "event": "influence_update", "data": {"before": {"env_policy": 0.02131420848249895}, "after": {"env_policy": 0.05053203041943488}}}
+{"tick": 5, "agent_id": "citizens1", "event": "influence_update", "data": {"before": {"env_policy": 0.2356227223285293}, "after": {"env_policy": 0.23708062672971747}}}
+{"tick": 5, "agent_id": "business1", "event": "influence_update", "data": {"before": {"env_policy": 0.09267063132954789}, "after": {"env_policy": 0.1075662642951721}}}
+{"tick": 5, "agent_id": "world", "event": "metrics", "data": {"polarization": 0.010120659010415596, "adoption_rate": 1.0, "degree_centrality": 0.9333333333333335, "radicalization": 0.18634020111212232}}
+{"tick": 0, "agent_id": "media1", "event": "broadcast_response", "data": {"message": "Policy P1 introduced: Carbon tax with subsidies for green tech.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.2}, "rad_index": 0.2}}
+{"tick": 0, "agent_id": "policy1", "event": "broadcast_response", "data": {"message": "Policy P1 introduced: Carbon tax with subsidies for green tech.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.4}, "rad_index": 0.4}}
+{"tick": 0, "agent_id": "citizens1", "event": "broadcast_response", "data": {"message": "Media digest at tick 0: continuing coverage of environmental policy.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.0}, "rad_index": 0.0}}
+{"tick": 0, "agent_id": "media1", "event": "influence_update", "data": {"before": {"env_policy": 0.2}, "after": {"env_policy": 0.18704}}}
+{"tick": 0, "agent_id": "policy1", "event": "influence_update", "data": {"before": {"env_policy": 0.4}, "after": {"env_policy": 0.33850016}}}
+{"tick": 0, "agent_id": "activist1", "event": "influence_update", "data": {"before": {"env_policy": 0.7}, "after": {"env_policy": 0.606246144}}}
+{"tick": 0, "agent_id": "conserv1", "event": "influence_update", "data": {"before": {"env_policy": -0.3}, "after": {"env_policy": -0.20199924275199996}}}
+{"tick": 0, "agent_id": "citizens1", "event": "influence_update", "data": {"before": {"env_policy": 0.0}, "after": {"env_policy": 0.10667830272}}}
+{"tick": 0, "agent_id": "business1", "event": "influence_update", "data": {"before": {"env_policy": -0.1}, "after": {"env_policy": -0.03669478527999999}}}
+{"tick": 0, "agent_id": "influencer1", "event": "influence_update", "data": {"before": {"env_policy": 0.3}, "after": {"env_policy": 0.2668609163264}}}
+{"tick": 0, "agent_id": "influencer2", "event": "influence_update", "data": {"before": {"env_policy": 0.5}, "after": {"env_policy": 0.45158362497023996}}}
+{"tick": 0, "agent_id": "factcheck1", "event": "influence_update", "data": {"before": {"env_policy": 0.2}, "after": {"env_policy": 0.21268361600000002}}}
+{"tick": 0, "agent_id": "factcheck2", "event": "influence_update", "data": {"before": {"env_policy": 0.3}, "after": {"env_policy": 0.2768525733376}}}
+{"tick": 0, "agent_id": "brand1", "event": "influence_update", "data": {"before": {"env_policy": 0.4}, "after": {"env_policy": 0.32602990922240005}}}
+{"tick": 0, "agent_id": "brand2", "event": "influence_update", "data": {"before": {"env_policy": -0.2}, "after": {"env_policy": -0.10957983956162559}}}
+{"tick": 0, "agent_id": "troll1", "event": "influence_update", "data": {"before": {"env_policy": -0.7}, "after": {"env_policy": -0.6743199697100799}}}
+{"tick": 0, "agent_id": "troll2", "event": "influence_update", "data": {"before": {"env_policy": -0.5}, "after": {"env_policy": -0.4667584}}}
+{"tick": 0, "agent_id": "bot1", "event": "influence_update", "data": {"before": {"env_policy": -0.6}, "after": {"env_policy": -0.58407996971008}}}
+{"tick": 0, "agent_id": "bot2", "event": "influence_update", "data": {"before": {"env_policy": -0.4}, "after": {"env_policy": -0.4078807999653806}}}
+{"tick": 0, "agent_id": "world", "event": "metrics", "data": {"polarization": 0.14129669477376877, "adoption_rate": 0.5625, "degree_centrality": 0.30833333333333346, "radicalization": 0.3283617658472379}}
+{"tick": 1, "agent_id": "media1", "event": "broadcast_response", "data": {"message": "Media framing: Emphasize economic transition benefits and job creation.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.18704}, "rad_index": 0.18704}}
+{"tick": 1, "agent_id": "citizens1", "event": "broadcast_response", "data": {"message": "Media digest at tick 1: continuing coverage of environmental policy.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.10667830272}, "rad_index": 0.10667830272}}
+{"tick": 1, "agent_id": "media1", "event": "influence_update", "data": {"before": {"env_policy": 0.18704}, "after": {"env_policy": 0.1775018180096}}}
+{"tick": 1, "agent_id": "policy1", "event": "influence_update", "data": {"before": {"env_policy": 0.33850016}, "after": {"env_policy": 0.2922867550045184}}}
+{"tick": 1, "agent_id": "activist1", "event": "influence_update", "data": {"before": {"env_policy": 0.606246144}, "after": {"env_policy": 0.5347251343047065}}}
+{"tick": 1, "agent_id": "conserv1", "event": "influence_update", "data": {"before": {"env_policy": -0.20199924275199996}, "after": {"env_policy": -0.12467207942761623}}}
+{"tick": 1, "agent_id": "citizens1", "event": "influence_update", "data": {"before": {"env_policy": 0.10667830272}, "after": {"env_policy": 0.1710566563353264}}}
+{"tick": 1, "agent_id": "business1", "event": "influence_update", "data": {"before": {"env_policy": -0.03669478527999999}, "after": {"env_policy": 0.010707244689343701}}}
+{"tick": 1, "agent_id": "influencer1", "event": "influence_update", "data": {"before": {"env_policy": 0.2668609163264}, "after": {"env_policy": 0.24750080447559278}}}
+{"tick": 1, "agent_id": "influencer2", "event": "influence_update", "data": {"before": {"env_policy": 0.45158362497023996}, "after": {"env_policy": 0.41427128570951244}}}
+{"tick": 1, "agent_id": "factcheck1", "event": "influence_update", "data": {"before": {"env_policy": 0.21268361600000002}, "after": {"env_policy": 0.21747756808131585}}}
+{"tick": 1, "agent_id": "factcheck2", "event": "influence_update", "data": {"before": {"env_policy": 0.2768525733376}, "after": {"env_policy": 0.25993735364138454}}}
+{"tick": 1, "agent_id": "brand1", "event": "influence_update", "data": {"before": {"env_policy": 0.32602990922240005}, "after": {"env_policy": 0.2747114111189062}}}
+{"tick": 1, "agent_id": "brand2", "event": "influence_update", "data": {"before": {"env_policy": -0.10957983956162559}, "after": {"env_policy": -0.042367935424976105}}}
+{"tick": 1, "agent_id": "troll1", "event": "influence_update", "data": {"before": {"env_policy": -0.6743199697100799}, "after": {"env_policy": -0.6471362300987813}}}
+{"tick": 1, "agent_id": "troll2", "event": "influence_update", "data": {"before": {"env_policy": -0.4667584}, "after": {"env_policy": -0.43759664151762195}}}
+{"tick": 1, "agent_id": "bot1", "event": "influence_update", "data": {"before": {"env_policy": -0.58407996971008}, "after": {"env_policy": -0.5657036540987814}}}
+{"tick": 1, "agent_id": "bot2", "event": "influence_update", "data": {"before": {"env_policy": -0.4078807999653806}, "after": {"env_policy": -0.4103335639195539}}}
+{"tick": 1, "agent_id": "world", "event": "metrics", "data": {"polarization": 0.1226746616919451, "adoption_rate": 0.625, "degree_centrality": 0.30833333333333346, "radicalization": 0.3017491334910961}}
+{"tick": 2, "agent_id": "activist1", "event": "broadcast_response", "data": {"message": "Public discourse: Debates on fairness and rural impacts.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.5347251343047065}, "rad_index": 0.5347251343047065}}
+{"tick": 2, "agent_id": "conserv1", "event": "broadcast_response", "data": {"message": "Public discourse: Debates on fairness and rural impacts.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": -0.12467207942761623}, "rad_index": 0.12467207942761623}}
+{"tick": 2, "agent_id": "citizens1", "event": "broadcast_response", "data": {"message": "Public discourse: Debates on fairness and rural impacts.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.1710566563353264}, "rad_index": 0.1710566563353264}}
+{"tick": 2, "agent_id": "citizens1", "event": "broadcast_response", "data": {"message": "Media digest at tick 2: continuing coverage of environmental policy.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.1710566563353264}, "rad_index": 0.1710566563353264}}
+{"tick": 2, "agent_id": "media1", "event": "influence_update", "data": {"before": {"env_policy": 0.1775018180096}, "after": {"env_policy": 0.17049438066609898}}}
+{"tick": 2, "agent_id": "policy1", "event": "influence_update", "data": {"before": {"env_policy": 0.2922867550045184}, "after": {"env_policy": 0.25755201575872627}}}
+{"tick": 2, "agent_id": "activist1", "event": "influence_update", "data": {"before": {"env_policy": 0.5347251343047065}, "after": {"env_policy": 0.47882427259935456}}}
+{"tick": 2, "agent_id": "conserv1", "event": "influence_update", "data": {"before": {"env_policy": -0.12467207942761623}, "after": {"env_policy": -0.06382895872879003}}}
+{"tick": 2, "agent_id": "citizens1", "event": "influence_update", "data": {"before": {"env_policy": 0.1710566563353264}, "after": {"env_policy": 0.20799590484463717}}}
+{"tick": 2, "agent_id": "business1", "event": "influence_update", "data": {"before": {"env_policy": 0.010707244689343701}, "after": {"env_policy": 0.046199934505867325}}}
+{"tick": 2, "agent_id": "influencer1", "event": "influence_update", "data": {"before": {"env_policy": 0.24750080447559278}, "after": {"env_policy": 0.23598365122464265}}}
+{"tick": 2, "agent_id": "influencer2", "event": "influence_update", "data": {"before": {"env_policy": 0.41427128570951244}, "after": {"env_policy": 0.3843104074310556}}}
+{"tick": 2, "agent_id": "factcheck1", "event": "influence_update", "data": {"before": {"env_policy": 0.21747756808131585}, "after": {"env_policy": 0.21725652598168738}}}
+{"tick": 2, "agent_id": "factcheck2", "event": "influence_update", "data": {"before": {"env_policy": 0.25993735364138454}, "after": {"env_policy": 0.24667553285761581}}}
+{"tick": 2, "agent_id": "brand1", "event": "influence_update", "data": {"before": {"env_policy": 0.2747114111189062}, "after": {"env_policy": 0.23955620460578175}}}
+{"tick": 2, "agent_id": "brand2", "event": "influence_update", "data": {"before": {"env_policy": -0.042367935424976105}, "after": {"env_policy": 0.007587689107135651}}}
+{"tick": 2, "agent_id": "troll1", "event": "influence_update", "data": {"before": {"env_policy": -0.6471362300987813}, "after": {"env_policy": -0.6191134228663817}}}
+{"tick": 2, "agent_id": "troll2", "event": "influence_update", "data": {"before": {"env_policy": -0.43759664151762195}, "after": {"env_policy": -0.4117026473606244}}}
+{"tick": 2, "agent_id": "bot1", "event": "influence_update", "data": {"before": {"env_policy": -0.5657036540987814}, "after": {"env_policy": -0.5456286662839818}}}
+{"tick": 2, "agent_id": "bot2", "event": "influence_update", "data": {"before": {"env_policy": -0.4103335639195539}, "after": {"env_policy": -0.4084990995872606}}}
+{"tick": 2, "agent_id": "world", "event": "metrics", "data": {"polarization": 0.10925637343698588, "adoption_rate": 0.6875, "degree_centrality": 0.30833333333333346, "radicalization": 0.2838255821506026}}
+{"tick": 3, "agent_id": "activist1", "event": "broadcast_response", "data": {"message": "Secondary effects: Industry lobby raises concerns; activists launch campaign.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.47882427259935456}, "rad_index": 0.47882427259935456}}
+{"tick": 3, "agent_id": "business1", "event": "broadcast_response", "data": {"message": "Secondary effects: Industry lobby raises concerns; activists launch campaign.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.046199934505867325}, "rad_index": 0.046199934505867325}}
+{"tick": 3, "agent_id": "citizens1", "event": "broadcast_response", "data": {"message": "Media digest at tick 3: continuing coverage of environmental policy.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.20799590484463717}, "rad_index": 0.20799590484463717}}
+{"tick": 3, "agent_id": "media1", "event": "influence_update", "data": {"before": {"env_policy": 0.17049438066609898}, "after": {"env_policy": 0.16535640643039345}}}
+{"tick": 3, "agent_id": "policy1", "event": "influence_update", "data": {"before": {"env_policy": 0.25755201575872627}, "after": {"env_policy": 0.23143824472971042}}}
+{"tick": 3, "agent_id": "activist1", "event": "influence_update", "data": {"before": {"env_policy": 0.47882427259935456}, "after": {"env_policy": 0.4340867682289416}}}
+{"tick": 3, "agent_id": "conserv1", "event": "influence_update", "data": {"before": {"env_policy": -0.06382895872879003}, "after": {"env_policy": -0.016077169792054667}}}
+{"tick": 3, "agent_id": "citizens1", "event": "influence_update", "data": {"before": {"env_policy": 0.20799590484463717}, "after": {"env_policy": 0.22735006899861376}}}
+{"tick": 3, "agent_id": "business1", "event": "influence_update", "data": {"before": {"env_policy": 0.046199934505867325}, "after": {"env_policy": 0.07277437680042298}}}
+{"tick": 3, "agent_id": "influencer1", "event": "influence_update", "data": {"before": {"env_policy": 0.23598365122464265}, "after": {"env_policy": 0.22873242381562528}}}
+{"tick": 3, "agent_id": "influencer2", "event": "influence_update", "data": {"before": {"env_policy": 0.3843104074310556}, "after": {"env_policy": 0.35934865213281797}}}
+{"tick": 3, "agent_id": "factcheck1", "event": "influence_update", "data": {"before": {"env_policy": 0.21725652598168738}, "after": {"env_policy": 0.21400368709687323}}}
+{"tick": 3, "agent_id": "factcheck2", "event": "influence_update", "data": {"before": {"env_policy": 0.24667553285761581}, "after": {"env_policy": 0.23564779683931952}}}
+{"tick": 3, "agent_id": "brand1", "event": "influence_update", "data": {"before": {"env_policy": 0.23955620460578175}, "after": {"env_policy": 0.21576008991139473}}}
+{"tick": 3, "agent_id": "brand2", "event": "influence_update", "data": {"before": {"env_policy": 0.007587689107135651}, "after": {"env_policy": 0.04471351690967568}}}
+{"tick": 3, "agent_id": "troll1", "event": "influence_update", "data": {"before": {"env_policy": -0.6191134228663817}, "after": {"env_policy": -0.5907592507642624}}}
+{"tick": 3, "agent_id": "troll2", "event": "influence_update", "data": {"before": {"env_policy": -0.4117026473606244}, "after": {"env_policy": -0.38843576085723797}}}
+{"tick": 3, "agent_id": "bot1", "event": "influence_update", "data": {"before": {"env_policy": -0.5456286662839818}, "after": {"env_policy": -0.5244466064243046}}}
+{"tick": 3, "agent_id": "bot2", "event": "influence_update", "data": {"before": {"env_policy": -0.4084990995872606}, "after": {"env_policy": -0.40330040710324766}}}
+{"tick": 3, "agent_id": "world", "event": "metrics", "data": {"polarization": 0.0987168350819705, "adoption_rate": 0.6875, "degree_centrality": 0.30833333333333346, "radicalization": 0.272014451677181}}
+{"tick": 4, "agent_id": "citizens1", "event": "broadcast_response", "data": {"message": "Media digest at tick 4: continuing coverage of environmental policy.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.22735006899861376}, "rad_index": 0.22735006899861376}}
+{"tick": 4, "agent_id": "media1", "event": "influence_update", "data": {"before": {"env_policy": 0.16535640643039345}, "after": {"env_policy": 0.1615975615341181}}}
+{"tick": 4, "agent_id": "policy1", "event": "influence_update", "data": {"before": {"env_policy": 0.23143824472971042}, "after": {"env_policy": 0.21180046104421968}}}
+{"tick": 4, "agent_id": "activist1", "event": "influence_update", "data": {"before": {"env_policy": 0.4340867682289416}, "after": {"env_policy": 0.39749262667777635}}}
+{"tick": 4, "agent_id": "conserv1", "event": "influence_update", "data": {"before": {"env_policy": -0.016077169792054667}, "after": {"env_policy": 0.02131420848249895}}}
+{"tick": 4, "agent_id": "citizens1", "event": "influence_update", "data": {"before": {"env_policy": 0.22735006899861376}, "after": {"env_policy": 0.2356227223285293}}}
+{"tick": 4, "agent_id": "business1", "event": "influence_update", "data": {"before": {"env_policy": 0.07277437680042298}, "after": {"env_policy": 0.09267063132954789}}}
+{"tick": 4, "agent_id": "influencer1", "event": "influence_update", "data": {"before": {"env_policy": 0.22873242381562528}, "after": {"env_policy": 0.22365139175640114}}}
+{"tick": 4, "agent_id": "influencer2", "event": "influence_update", "data": {"before": {"env_policy": 0.35934865213281797}, "after": {"env_policy": 0.3379183523131622}}}
+{"tick": 4, "agent_id": "factcheck1", "event": "influence_update", "data": {"before": {"env_policy": 0.21400368709687323}, "after": {"env_policy": 0.20906681319095993}}}
+{"tick": 4, "agent_id": "factcheck2", "event": "influence_update", "data": {"before": {"env_policy": 0.23564779683931952}, "after": {"env_policy": 0.22609420460538232}}}
+{"tick": 4, "agent_id": "brand1", "event": "influence_update", "data": {"before": {"env_policy": 0.21576008991139473}, "after": {"env_policy": 0.19982382077107166}}}
+{"tick": 4, "agent_id": "brand2", "event": "influence_update", "data": {"before": {"env_policy": 0.04471351690967568}, "after": {"env_policy": 0.0723013385916948}}}
+{"tick": 4, "agent_id": "troll1", "event": "influence_update", "data": {"before": {"env_policy": -0.5907592507642624}, "after": {"env_policy": -0.5624567040804104}}}
+{"tick": 4, "agent_id": "troll2", "event": "influence_update", "data": {"before": {"env_policy": -0.38843576085723797}, "after": {"env_policy": -0.3672906315853539}}}
+{"tick": 4, "agent_id": "bot1", "event": "influence_update", "data": {"before": {"env_policy": -0.5244466064243046}, "after": {"env_policy": -0.5026161738280325}}}
+{"tick": 4, "agent_id": "bot2", "event": "influence_update", "data": {"before": {"env_policy": -0.40330040710324766}, "after": {"env_policy": -0.39548322518570234}}}
+{"tick": 4, "agent_id": "world", "event": "metrics", "data": {"polarization": 0.0898944636484996, "adoption_rate": 0.75, "degree_centrality": 0.30833333333333346, "radicalization": 0.26357505420655386}}
+{"tick": 5, "agent_id": "citizens1", "event": "broadcast_response", "data": {"message": "Media digest at tick 5: continuing coverage of environmental policy.", "output": "Response: (offline) acknowledging event and maintaining current stance.", "belief_update": "", "beliefs": {"env_policy": 0.2356227223285293}, "rad_index": 0.2356227223285293}}
+{"tick": 5, "agent_id": "media1", "event": "influence_update", "data": {"before": {"env_policy": 0.1615975615341181}, "after": {"env_policy": 0.1588546071707101}}}
+{"tick": 5, "agent_id": "policy1", "event": "influence_update", "data": {"before": {"env_policy": 0.21180046104421968}, "after": {"env_policy": 0.19702840196358298}}}
+{"tick": 5, "agent_id": "activist1", "event": "influence_update", "data": {"before": {"env_policy": 0.39749262667777635}, "after": {"env_policy": 0.3669792760941165}}}
+{"tick": 5, "agent_id": "conserv1", "event": "influence_update", "data": {"before": {"env_policy": 0.02131420848249895}, "after": {"env_policy": 0.05053203041943488}}}
+{"tick": 5, "agent_id": "citizens1", "event": "influence_update", "data": {"before": {"env_policy": 0.2356227223285293}, "after": {"env_policy": 0.23708062672971747}}}
+{"tick": 5, "agent_id": "business1", "event": "influence_update", "data": {"before": {"env_policy": 0.09267063132954789}, "after": {"env_policy": 0.1075662642951721}}}
+{"tick": 5, "agent_id": "influencer1", "event": "influence_update", "data": {"before": {"env_policy": 0.22365139175640114}, "after": {"env_policy": 0.21956078290965828}}}
+{"tick": 5, "agent_id": "influencer2", "event": "influence_update", "data": {"before": {"env_policy": 0.3379183523131622}, "after": {"env_policy": 0.31910497298372564}}}
+{"tick": 5, "agent_id": "factcheck1", "event": "influence_update", "data": {"before": {"env_policy": 0.20906681319095993}, "after": {"env_policy": 0.20334387352639977}}}
+{"tick": 5, "agent_id": "factcheck2", "event": "influence_update", "data": {"before": {"env_policy": 0.22609420460538232}, "after": {"env_policy": 0.21761813813117453}}}
+{"tick": 5, "agent_id": "brand1", "event": "influence_update", "data": {"before": {"env_policy": 0.19982382077107166}, "after": {"env_policy": 0.18923789151181428}}}
+{"tick": 5, "agent_id": "brand2", "event": "influence_update", "data": {"before": {"env_policy": 0.0723013385916948}, "after": {"env_policy": 0.09279897392081023}}}
+{"tick": 5, "agent_id": "troll1", "event": "influence_update", "data": {"before": {"env_policy": -0.5624567040804104}, "after": {"env_policy": -0.5344903401578797}}}
+{"tick": 5, "agent_id": "troll2", "event": "influence_update", "data": {"before": {"env_policy": -0.3672906315853539}, "after": {"env_policy": -0.34786871542649145}}}
+{"tick": 5, "agent_id": "bot1", "event": "influence_update", "data": {"before": {"env_policy": -0.5026161738280325}, "after": {"env_policy": -0.48049024565813375}}}
+{"tick": 5, "agent_id": "bot2", "event": "influence_update", "data": {"before": {"env_policy": -0.39548322518570234}, "after": {"env_policy": -0.38564942478389425}}}
+{"tick": 5, "agent_id": "world", "event": "metrics", "data": {"polarization": 0.08219777819051288, "adoption_rate": 0.75, "degree_centrality": 0.30833333333333346, "radicalization": 0.2567627853551698}}
